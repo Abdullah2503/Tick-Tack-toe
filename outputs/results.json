@@ -1,0 +1,651 @@
+{
+  "config": {
+    "episodes": 80000,
+    "alpha": 0.15,
+    "gamma": 0.95,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay": 0.99993,
+    "curriculum": "mixed",
+    "random_prob": 0.5,
+    "seed": 42,
+    "eval_games_per_matchup": 1000
+  },
+  "q_states_learned": 4491,
+  "checkpoints": [
+    {
+      "episode": 0,
+      "epsilon": 1.0,
+      "q_states": 0,
+      "random_mean_reward": 0.015,
+      "random_win_rate": 45.25,
+      "tactical_mean_reward": -0.8899999999999999,
+      "tactical_non_loss_rate": 10.25,
+      "minimax_mean_reward": -0.8625,
+      "minimax_non_loss_rate": 13.75,
+      "minimax_loss_rate": 86.25
+    },
+    {
+      "episode": 4000,
+      "epsilon": 0.7557763344656478,
+      "q_states": 4040,
+      "random_mean_reward": 0.7025,
+      "random_win_rate": 82.5,
+      "tactical_mean_reward": -0.685,
+      "tactical_non_loss_rate": 31.5,
+      "minimax_mean_reward": -0.7575000000000001,
+      "minimax_non_loss_rate": 24.25,
+      "minimax_loss_rate": 75.75
+    },
+    {
+      "episode": 8000,
+      "epsilon": 0.5711978677383281,
+      "q_states": 4363,
+      "random_mean_reward": 0.7849999999999999,
+      "random_win_rate": 86.75,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.435,
+      "minimax_non_loss_rate": 56.5,
+      "minimax_loss_rate": 43.5
+    },
+    {
+      "episode": 12000,
+      "epsilon": 0.4316978307338693,
+      "q_states": 4425,
+      "random_mean_reward": 0.8775,
+      "random_win_rate": 91.75,
+      "tactical_mean_reward": -0.0825,
+      "tactical_non_loss_rate": 91.75,
+      "minimax_mean_reward": -0.465,
+      "minimax_non_loss_rate": 53.5,
+      "minimax_loss_rate": 46.5
+    },
+    {
+      "episode": 16000,
+      "epsilon": 0.32626700410881576,
+      "q_states": 4452,
+      "random_mean_reward": 0.8975,
+      "random_win_rate": 91.75,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.4025,
+      "minimax_non_loss_rate": 59.75,
+      "minimax_loss_rate": 40.25
+    },
+    {
+      "episode": 20000,
+      "epsilon": 0.24658488042244894,
+      "q_states": 4466,
+      "random_mean_reward": 0.8725,
+      "random_win_rate": 89.25,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.38,
+      "minimax_non_loss_rate": 62.0,
+      "minimax_loss_rate": 38.0
+    },
+    {
+      "episode": 24000,
+      "epsilon": 0.18636301706032926,
+      "q_states": 4467,
+      "random_mean_reward": 0.9275,
+      "random_win_rate": 94.25,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.3175,
+      "minimax_non_loss_rate": 68.25,
+      "minimax_loss_rate": 31.75
+    },
+    {
+      "episode": 28000,
+      "epsilon": 0.14084875791381532,
+      "q_states": 4470,
+      "random_mean_reward": 0.8999999999999999,
+      "random_win_rate": 90.75,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.1275,
+      "minimax_non_loss_rate": 87.25,
+      "minimax_loss_rate": 12.75
+    },
+    {
+      "episode": 32000,
+      "epsilon": 0.10645015797014294,
+      "q_states": 4474,
+      "random_mean_reward": 0.94,
+      "random_win_rate": 94.25,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.105,
+      "minimax_non_loss_rate": 89.5,
+      "minimax_loss_rate": 10.5
+    },
+    {
+      "episode": 36000,
+      "epsilon": 0.08045251019396386,
+      "q_states": 4477,
+      "random_mean_reward": 0.9275,
+      "random_win_rate": 93.25,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.0775,
+      "minimax_non_loss_rate": 92.25,
+      "minimax_loss_rate": 7.75
+    },
+    {
+      "episode": 40000,
+      "epsilon": 0.060804103252954225,
+      "q_states": 4482,
+      "random_mean_reward": 0.9375,
+      "random_win_rate": 94.25,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.0675,
+      "minimax_non_loss_rate": 93.25,
+      "minimax_loss_rate": 6.75
+    },
+    {
+      "episode": 44000,
+      "epsilon": 0.05,
+      "q_states": 4485,
+      "random_mean_reward": 0.9450000000000001,
+      "random_win_rate": 94.75,
+      "tactical_mean_reward": 0.1425,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.06,
+      "minimax_non_loss_rate": 94.0,
+      "minimax_loss_rate": 6.0
+    },
+    {
+      "episode": 48000,
+      "epsilon": 0.05,
+      "q_states": 4485,
+      "random_mean_reward": 0.9550000000000001,
+      "random_win_rate": 95.75,
+      "tactical_mean_reward": 0.5,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.0875,
+      "minimax_non_loss_rate": 91.25,
+      "minimax_loss_rate": 8.75
+    },
+    {
+      "episode": 52000,
+      "epsilon": 0.05,
+      "q_states": 4485,
+      "random_mean_reward": 0.9425,
+      "random_win_rate": 94.5,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.09,
+      "minimax_non_loss_rate": 91.0,
+      "minimax_loss_rate": 9.0
+    },
+    {
+      "episode": 56000,
+      "epsilon": 0.05,
+      "q_states": 4487,
+      "random_mean_reward": 0.9225,
+      "random_win_rate": 93.5,
+      "tactical_mean_reward": 0.5,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.06,
+      "minimax_non_loss_rate": 94.0,
+      "minimax_loss_rate": 6.0
+    },
+    {
+      "episode": 60000,
+      "epsilon": 0.05,
+      "q_states": 4488,
+      "random_mean_reward": 0.9575,
+      "random_win_rate": 96.0,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.0275,
+      "minimax_non_loss_rate": 97.25,
+      "minimax_loss_rate": 2.75
+    },
+    {
+      "episode": 64000,
+      "epsilon": 0.05,
+      "q_states": 4488,
+      "random_mean_reward": 0.925,
+      "random_win_rate": 92.5,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": 0.0,
+      "minimax_non_loss_rate": 100.0,
+      "minimax_loss_rate": 0.0
+    },
+    {
+      "episode": 68000,
+      "epsilon": 0.05,
+      "q_states": 4489,
+      "random_mean_reward": 0.9625,
+      "random_win_rate": 96.25,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": 0.0,
+      "minimax_non_loss_rate": 100.0,
+      "minimax_loss_rate": 0.0
+    },
+    {
+      "episode": 72000,
+      "epsilon": 0.05,
+      "q_states": 4491,
+      "random_mean_reward": 0.9325,
+      "random_win_rate": 94.0,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.055,
+      "minimax_non_loss_rate": 94.5,
+      "minimax_loss_rate": 5.5
+    },
+    {
+      "episode": 76000,
+      "epsilon": 0.05,
+      "q_states": 4491,
+      "random_mean_reward": 0.9425,
+      "random_win_rate": 94.25,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.0125,
+      "minimax_non_loss_rate": 98.75,
+      "minimax_loss_rate": 1.25
+    },
+    {
+      "episode": 80000,
+      "epsilon": 0.05,
+      "q_states": 4491,
+      "random_mean_reward": 0.9225,
+      "random_win_rate": 92.75,
+      "tactical_mean_reward": 0.0,
+      "tactical_non_loss_rate": 100.0,
+      "minimax_mean_reward": -0.015,
+      "minimax_non_loss_rate": 98.5,
+      "minimax_loss_rate": 1.5
+    }
+  ],
+  "baseline_eval": {
+    "random_as_X": {
+      "games": 1000,
+      "wins": 560,
+      "draws": 128,
+      "losses": 312,
+      "win_rate": 56.0,
+      "draw_rate": 12.8,
+      "loss_rate": 31.2,
+      "non_loss_rate": 68.8,
+      "mean_reward": 0.248
+    },
+    "random_as_O": {
+      "games": 1000,
+      "wins": 279,
+      "draws": 125,
+      "losses": 596,
+      "win_rate": 27.9,
+      "draw_rate": 12.5,
+      "loss_rate": 59.6,
+      "non_loss_rate": 40.4,
+      "mean_reward": -0.317
+    },
+    "tactical_as_X": {
+      "games": 1000,
+      "wins": 13,
+      "draws": 141,
+      "losses": 846,
+      "win_rate": 1.3,
+      "draw_rate": 14.1,
+      "loss_rate": 84.6,
+      "non_loss_rate": 15.4,
+      "mean_reward": -0.833
+    },
+    "tactical_as_O": {
+      "games": 1000,
+      "wins": 0,
+      "draws": 41,
+      "losses": 959,
+      "win_rate": 0.0,
+      "draw_rate": 4.1,
+      "loss_rate": 95.9,
+      "non_loss_rate": 4.1,
+      "mean_reward": -0.959
+    },
+    "minimax_as_X": {
+      "games": 1000,
+      "wins": 0,
+      "draws": 221,
+      "losses": 779,
+      "win_rate": 0.0,
+      "draw_rate": 22.1,
+      "loss_rate": 77.9,
+      "non_loss_rate": 22.1,
+      "mean_reward": -0.779
+    },
+    "minimax_as_O": {
+      "games": 1000,
+      "wins": 0,
+      "draws": 33,
+      "losses": 967,
+      "win_rate": 0.0,
+      "draw_rate": 3.3,
+      "loss_rate": 96.7,
+      "non_loss_rate": 3.3,
+      "mean_reward": -0.967
+    }
+  },
+  "trained_eval": {
+    "random_as_X": {
+      "games": 1000,
+      "wins": 984,
+      "draws": 16,
+      "losses": 0,
+      "win_rate": 98.4,
+      "draw_rate": 1.6,
+      "loss_rate": 0.0,
+      "non_loss_rate": 100.0,
+      "mean_reward": 0.984
+    },
+    "random_as_O": {
+      "games": 1000,
+      "wins": 889,
+      "draws": 109,
+      "losses": 2,
+      "win_rate": 88.9,
+      "draw_rate": 10.9,
+      "loss_rate": 0.2,
+      "non_loss_rate": 99.8,
+      "mean_reward": 0.887
+    },
+    "tactical_as_X": {
+      "games": 1000,
+      "wins": 0,
+      "draws": 1000,
+      "losses": 0,
+      "win_rate": 0.0,
+      "draw_rate": 100.0,
+      "loss_rate": 0.0,
+      "non_loss_rate": 100.0,
+      "mean_reward": 0.0
+    },
+    "tactical_as_O": {
+      "games": 1000,
+      "wins": 0,
+      "draws": 1000,
+      "losses": 0,
+      "win_rate": 0.0,
+      "draw_rate": 100.0,
+      "loss_rate": 0.0,
+      "non_loss_rate": 100.0,
+      "mean_reward": 0.0
+    },
+    "minimax_as_X": {
+      "games": 1000,
+      "wins": 0,
+      "draws": 1000,
+      "losses": 0,
+      "win_rate": 0.0,
+      "draw_rate": 100.0,
+      "loss_rate": 0.0,
+      "non_loss_rate": 100.0,
+      "mean_reward": 0.0
+    },
+    "minimax_as_O": {
+      "games": 1000,
+      "wins": 0,
+      "draws": 976,
+      "losses": 24,
+      "win_rate": 0.0,
+      "draw_rate": 97.6,
+      "loss_rate": 2.4,
+      "non_loss_rate": 97.6,
+      "mean_reward": -0.024
+    }
+  },
+  "ablation_eval": {
+    "random": {
+      "random_as_X": {
+        "games": 1000,
+        "wins": 993,
+        "draws": 7,
+        "losses": 0,
+        "win_rate": 99.3,
+        "draw_rate": 0.7,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.993
+      },
+      "random_as_O": {
+        "games": 1000,
+        "wins": 911,
+        "draws": 80,
+        "losses": 9,
+        "win_rate": 91.1,
+        "draw_rate": 8.0,
+        "loss_rate": 0.9,
+        "non_loss_rate": 99.1,
+        "mean_reward": 0.902
+      },
+      "tactical_as_X": {
+        "games": 1000,
+        "wins": 0,
+        "draws": 1000,
+        "losses": 0,
+        "win_rate": 0.0,
+        "draw_rate": 100.0,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.0
+      },
+      "tactical_as_O": {
+        "games": 1000,
+        "wins": 0,
+        "draws": 1000,
+        "losses": 0,
+        "win_rate": 0.0,
+        "draw_rate": 100.0,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.0
+      },
+      "minimax_as_X": {
+        "games": 1000,
+        "wins": 0,
+        "draws": 1000,
+        "losses": 0,
+        "win_rate": 0.0,
+        "draw_rate": 100.0,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.0
+      },
+      "minimax_as_O": {
+        "games": 1000,
+        "wins": 0,
+        "draws": 953,
+        "losses": 47,
+        "win_rate": 0.0,
+        "draw_rate": 95.3,
+        "loss_rate": 4.7,
+        "non_loss_rate": 95.3,
+        "mean_reward": -0.047
+      }
+    },
+    "self_play": {
+      "random_as_X": {
+        "games": 1000,
+        "wins": 990,
+        "draws": 10,
+        "losses": 0,
+        "win_rate": 99.0,
+        "draw_rate": 1.0,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.99
+      },
+      "random_as_O": {
+        "games": 1000,
+        "wins": 910,
+        "draws": 90,
+        "losses": 0,
+        "win_rate": 91.0,
+        "draw_rate": 9.0,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.91
+      },
+      "tactical_as_X": {
+        "games": 1000,
+        "wins": 0,
+        "draws": 1000,
+        "losses": 0,
+        "win_rate": 0.0,
+        "draw_rate": 100.0,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.0
+      },
+      "tactical_as_O": {
+        "games": 1000,
+        "wins": 0,
+        "draws": 1000,
+        "losses": 0,
+        "win_rate": 0.0,
+        "draw_rate": 100.0,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.0
+      },
+      "minimax_as_X": {
+        "games": 1000,
+        "wins": 0,
+        "draws": 1000,
+        "losses": 0,
+        "win_rate": 0.0,
+        "draw_rate": 100.0,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.0
+      },
+      "minimax_as_O": {
+        "games": 1000,
+        "wins": 0,
+        "draws": 1000,
+        "losses": 0,
+        "win_rate": 0.0,
+        "draw_rate": 100.0,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.0
+      }
+    },
+    "mixed": {
+      "random_as_X": {
+        "games": 1000,
+        "wins": 984,
+        "draws": 16,
+        "losses": 0,
+        "win_rate": 98.4,
+        "draw_rate": 1.6,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.984
+      },
+      "random_as_O": {
+        "games": 1000,
+        "wins": 889,
+        "draws": 109,
+        "losses": 2,
+        "win_rate": 88.9,
+        "draw_rate": 10.9,
+        "loss_rate": 0.2,
+        "non_loss_rate": 99.8,
+        "mean_reward": 0.887
+      },
+      "tactical_as_X": {
+        "games": 1000,
+        "wins": 0,
+        "draws": 1000,
+        "losses": 0,
+        "win_rate": 0.0,
+        "draw_rate": 100.0,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.0
+      },
+      "tactical_as_O": {
+        "games": 1000,
+        "wins": 0,
+        "draws": 1000,
+        "losses": 0,
+        "win_rate": 0.0,
+        "draw_rate": 100.0,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.0
+      },
+      "minimax_as_X": {
+        "games": 1000,
+        "wins": 0,
+        "draws": 1000,
+        "losses": 0,
+        "win_rate": 0.0,
+        "draw_rate": 100.0,
+        "loss_rate": 0.0,
+        "non_loss_rate": 100.0,
+        "mean_reward": 0.0
+      },
+      "minimax_as_O": {
+        "games": 1000,
+        "wins": 0,
+        "draws": 976,
+        "losses": 24,
+        "win_rate": 0.0,
+        "draw_rate": 97.6,
+        "loss_rate": 2.4,
+        "non_loss_rate": 97.6,
+        "mean_reward": -0.024
+      }
+    }
+  },
+  "sample_q_values": {
+    "empty_board": [
+      0.1546,
+      0.1217,
+      0.1567,
+      0.1576,
+      0.2125,
+      0.106,
+      0.1566,
+      0.1484,
+      0.1538
+    ],
+    "immediate_win_state": [
+      0.0,
+      0.0,
+      0.9544,
+      0.0,
+      0.0,
+      0.0214,
+      -0.15,
+      0.0,
+      0.0
+    ],
+    "critical_block_state": [
+      0.0,
+      0.0,
+      -0.055,
+      0.0078,
+      0.0,
+      -0.1269,
+      0.0,
+      -0.2775,
+      0.0322
+    ]
+  },
+  "demo_outcomes": {
+    "agent_x_vs_random": 1,
+    "random_x_vs_agent_o": -1,
+    "agent_x_vs_minimax": 0
+  }
+}
